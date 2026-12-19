@@ -14,22 +14,26 @@ Make the repo private if you do not want the public to see your numbers.
 
 ## Update it (2 minutes each night)
 
-Open `data.js`. Change the numbers in the last week line. Save. Commit.
+Open `data.js`. Add one new row at the bottom of the `days` list. Copy the line above it, change the date and the numbers. Save and refresh the page.
 
-At the start of a new week, copy the line, change `start`, set the numbers to 0.
+## The filter
 
-## Fields
+Buttons at the top: 7 days, 14 days, 30 days, All. A niche menu sits next to them.
+Tiles, funnel, bars, verdict, and the daily log follow the filter. Weekly targets scale to the days you pick.
+The money ring and milestones always use your whole data.
+
+## Fields (one row per day)
 
 | Field | Meaning |
 |---|---|
+| date | YYYY-MM-DD |
+| niche | clinic, real estate, ecommerce |
 | planned / done | Calendar blocks |
 | hours | Real freelance work hours |
 | posts | Posts published |
-| learn | Days you learned something |
+| learn | 1 if you learned something, else 0 |
 | sent / replies / calls | Outreach |
-| money | Rupees received |
-| niche | Niche tested this week |
+| clients | Clients signed that day |
+| money | Rupees received that day |
 
-## Test it locally
-
-Double-click `index.html`. It works without a server.
+Add `?demo` to the page address to preview with sample numbers.
